@@ -1,7 +1,8 @@
 {
   "meta": {
-    "as_of": "2026-12-16",
-    "scan_notes": "Daily scan 2026-12-16 HKT. Reviewed mail after last scan 2026-12-15 11:57:48 HKT. Updated cityu-youth-robotics-arena-2027: 2027 invitation states Secondary 1–3, 2027-03-13 09:30–17:30, Cantonese, and registration form. No new events."
+    "as_of": "2026-12-21",
+    "scan_notes": "Daily scan 2026-12-21 HKT. Reviewed mail after last scan 2026-12-18 12:03 HKT. Added cis-hk-hacks-2027, hksan-spead-brain-support-workshop-2027 and polyu-tencent-love-innovate-ageing-2027; extended piccks-2026-27 registration and submission deadline from 2027-01-15 to 2027-01-22. Catalogue 155.",
+    "event_count": 155
   },
   "events": [
     {
@@ -726,8 +727,8 @@
       "organizer": "香港教育城（教城）",
       "summary": "第三屆學生創新大賽，主題「創科同心・智連結：家・校・社區」。從家庭／校園／社區場景發掘真實問題，結合創科、AI 及 IT 提出可行方案。各組冠亞季軍及優異獎，另設最佳匯報、最具創意方案、最佳人工智能運用等特別獎；入圍決賽可於學與教博覽展示。屬 PICCKS 學生獎勵計劃旗下項目。",
       "eligibility": "小學組（小四至小六）、初中組（中一至中三）、高中組（中四至中六）；每隊 2–6 人同校；每校隊數不限",
-      "notes": "網上報名 https://www.hkedcity.net/registration/form.php?reg_form_id=1527 ；簡介會報名 https://forms.cloud.microsoft/r/rNVTGizrqi 。PICCKS 計劃首頁 https://student.edcity.hk/pri/zh-hant/piccks/202627/home/ 。原泛稱 PICCKS 條目，2026-10-21 按教城邀請信改為以學生創新大賽為主並更新賽制／資格。 2026-11-25 掃描補充：教城將於 2026-12-04 16:00–17:00 舉行線上比賽簡介會及設計思維工作坊，歡迎師生參加，報名 https://info.edcity.hk/zh/event/12331 ；報名截止仍為 2027-01-15。",
-      "deadline": "2027-01-15",
+      "notes": "網上報名 https://www.hkedcity.net/registration/form.php?reg_form_id=1527 ；簡介會報名 https://forms.cloud.microsoft/r/rNVTGizrqi 。PICCKS 計劃首頁 https://student.edcity.hk/pri/zh-hant/piccks/202627/home/ 。原泛稱 PICCKS 條目，2026-10-21 按教城邀請信改為以學生創新大賽為主並更新賽制／資格。 2026-11-25 掃描補充：教城將於 2026-12-04 16:00–17:00 舉行線上比賽簡介會及設計思維工作坊，歡迎師生參加，報名 https://info.edcity.hk/zh/event/12331 ；報名截止仍為 2027-01-15。 2026-12-21 掃描更新：教城 2026-12-18「截止日期更新」郵件公布，為讓更多學校及學生有充裕時間參與，比賽報名及作品提交截止日期現更新至 2027-01-22（星期五）（原為 2027-01-15）；教城比賽網站「報名日期」亦列 2026-10-02 至 2027-01-22。另教城於 2027-01-04（星期一）16:00–17:00 舉行線上「AI應用工作坊」（Zoom），協助參賽學生把 AI 融入創科方案，工作坊頁 https://info.edcity.hk/zh/event/12383 。",
+      "deadline": "2027-01-22",
       "event_dates": "線上簡介會 2026-10-23 16:00–16:30；線上比賽簡介會及設計思維工作坊 2026-12-04 16:00–17:00（報名 https://info.edcity.hk/zh/event/12331）；初賽建議書→複賽線上匯報→決賽現場；決賽及展示於學與教博覽",
       "official_link": "https://www.edcity.hk/home/zh-hant/sic/202627/introduction/",
       "scores": {
@@ -3194,6 +3195,69 @@
         "complexity": 3
       },
       "total_recommend": 8,
+      "upcoming": true
+    },
+    {
+      "id": "cis-hk-hacks-2027",
+      "name": "Alibaba Cloud × HK Hacks 2027（全港中學生黑客松）",
+      "name_en": "Alibaba Cloud × HK Hacks 2027",
+      "domain": "STEM / Programming / Hackathon / Robotics",
+      "event_dates": "啟動禮（Launch day）2027-03-13（星期六）漢基國際學校；製作週 2027-03-13 至 03-20；成果展覽及匯報、頒獎 2027-03-20（星期六）漢基國際學校",
+      "deadline": "2027-02-13",
+      "organizer": "漢基國際學校（Chinese International School）電腦科學學會（CIS Computer Science Council）；冠名贊助：阿里雲（Alibaba Cloud）",
+      "eligibility": "12–18 歲（Grade 6–11）學生，來自香港或大灣區；每人填一份報名表，每隊最多 5 人，可個人報名由主辦分配隊伍；費用全免",
+      "summary": "全港中學生黑客松，學生組隊圍繞真實世界問題製作科技項目，並在成果展覽向業界評審匯報。設四個組別：48 小時黑客松、一週黑客松（初階）、一週黑客松（中階），以及今年新增的機械人組 RoboRave XRG Robotics Tournament（XRG Cyber Arena Challenge）。總獎金 HK$17,000；第 1–3 組勝出隊伍或獲邀在阿里雲科技活動中展示作品。",
+      "official_link": "https://hkhacks.org/",
+      "scores": {
+        "organizer_scale": 3,
+        "awards": 3,
+        "recognition": 2,
+        "complexity": 3
+      },
+      "notes": "報名表 https://forms.gle/egatNmiu6LqSqh4H6 。截止日期不一致：2026-12-18 邀請信及海報寫報名 2027-02-13（星期六）截止，但 2026-12-21 查閱官網 hkhacks.org 顯示報名 2027-02-20（星期六）截止；穩陣起見以較早的 2027-02-13 為準。家長／監護人須填寫報名表最後兩部分並同意 CIS 學生行為守則。分數：規模3（國際學校學生學會主辦、阿里雲冠名贊助的全港賽）／獎項3（總獎金 HK$17,000）／認受2／複雜3（團隊科技項目及匯報）。",
+      "total_recommend": 8,
+      "upcoming": true
+    },
+    {
+      "id": "hksan-spead-brain-support-workshop-2027",
+      "name": "SPEAD - Brain Support Workshop 2027（HKSAN 腦神經科學體驗工作坊）",
+      "name_en": "SPEAD - Brain Support Workshop 2027",
+      "domain": "Science / Neuroscience / Medicine / University Exposure",
+      "event_dates": "2027-02-20（星期六）及 2027-02-21（星期日）09:00–17:00，香港中文大學及香港大學醫學院校園",
+      "deadline": "2027-01-24",
+      "organizer": "香港神經科學學生聯會（Hong Kong Student Association of Neuroscience, HKSAN）",
+      "eligibility": "中四至中六（Year 10–12）學生；名額有限，先到先得",
+      "summary": "為對醫科或相關學科有興趣的中學生而設的兩日體驗工作坊：神經科醫生等醫護專業人員講解主要腦神經疾病；與柏金遜症及癲癇症患者交流；音樂、治療犬、戲劇及園藝手工等互動治療工作坊；醫科及文科大學生分享大學生活；中大及港大校園導賞；執業醫生分享職業路向。完成後獲發證書。",
+      "official_link": "https://www.hksaneuroscience.org/",
+      "scores": {
+        "organizer_scale": 2,
+        "awards": 1,
+        "recognition": 2,
+        "complexity": 2
+      },
+      "notes": "報名費：2027-01-10 或之前 HK$80；2027-01-11 至 01-24 HK$100。報名截止 2027-01-24（星期日）23:59。報名 Google Form https://forms.gle/HuKrhGK4R3XcnmJJA 。主辦稱過去 4 個學年約有 1,000 名本地中學生參加。分數：規模2（大學生學會主辦）／獎項1（完成證書）／認受2／複雜2（兩日體驗工作坊）。",
+      "total_recommend": 5,
+      "upcoming": true
+    },
+    {
+      "id": "polyu-tencent-love-innovate-ageing-2027",
+      "name": "騰訊小紅花科創家 之「愛。創耆樂」2027",
+      "name_en": "Tencent Little Red Flower Innovators: Love·Innovate for Happy Ageing 2027",
+      "domain": "STEM / Social Innovation / Gerontechnology / Ageing",
+      "event_dates": "簡介會 2026-12-23（星期三）16:00（Zoom 直播）；比賽／活動日 2027-06-30 香港理工大學",
+      "deadline": null,
+      "organizer": "香港理工大學生物醫學工程及體育科技學系（ActionHub）",
+      "eligibility": null,
+      "summary": "理大生物醫學工程及體育科技學系舉辦的「愛。創耆樂」2027 年度活動，鼓勵學生運用 STEAM 及 AI 設計樂齡科技方案。今年新增老師導師培訓班，透過工作坊讓老師掌握三個 STEAM 精修班重點及 AI Agent 工具應用，以指導學生製作樂齡科技原型。簡介會介紹活動理念、參賽須知及注意事項。",
+      "official_link": "https://forms.gle/Gtaw1dsoEaMVUthT9",
+      "scores": {
+        "organizer_scale": 3,
+        "awards": 3,
+        "recognition": 3,
+        "complexity": 3
+      },
+      "notes": "連結為簡介會登記表 https://forms.gle/Gtaw1dsoEaMVUthT9 。郵件未列報名截止日期、參賽資格及獎項，故 deadline 及 eligibility 留空，不臆造。與第7屆「愛．創耆樂」挑戰賽（love-innovate-ageing-7，比賽日 2027-02-20）為同一系列的不同項目，分開收錄。分數：規模3（理大學系主辦）／獎項3（沿用同系列往屆的公開比賽及頒獎，本屆未列明）／認受3／複雜3。",
+      "total_recommend": 9,
       "upcoming": true
     }
   ]
