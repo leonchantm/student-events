@@ -1,8 +1,8 @@
 {
   "meta": {
-    "as_of": "2026-12-21",
-    "scan_notes": "Daily scan 2026-12-21 HKT. Reviewed mail after last scan 2026-12-18 12:03 HKT. Added cis-hk-hacks-2027, hksan-spead-brain-support-workshop-2027 and polyu-tencent-love-innovate-ageing-2027; extended piccks-2026-27 registration and submission deadline from 2027-01-15 to 2027-01-22. Catalogue 155.",
-    "event_count": 155
+    "as_of": "2026-12-22",
+    "scan_notes": "Daily scan 2026-12-22 HKT. Reviewed mail after last scan 2026-12-21 12:02 HKT. Added polyu-bochk-lion-rock-to-space-2026-27, cuhk-life-sciences-outreach-talks and eduhk-psych-relationships-talk-2027. Catalogue 158.",
+    "event_count": 158
   },
   "events": [
     {
@@ -3258,6 +3258,69 @@
       },
       "notes": "連結為簡介會登記表 https://forms.gle/Gtaw1dsoEaMVUthT9 。郵件未列報名截止日期、參賽資格及獎項，故 deadline 及 eligibility 留空，不臆造。與第7屆「愛．創耆樂」挑戰賽（love-innovate-ageing-7，比賽日 2027-02-20）為同一系列的不同項目，分開收錄。分數：規模3（理大學系主辦）／獎項3（沿用同系列往屆的公開比賽及頒獎，本屆未列明）／認受3／複雜3。",
       "total_recommend": 9,
+      "upcoming": true
+    },
+    {
+      "id": "polyu-bochk-lion-rock-to-space-2026-27",
+      "name": "PolyU × BOCHK \"From Lion Rock to Space\" Aerospace Outreach Programme 2026/27（理大 × 中銀香港「由獅子山到太空」航天外展計劃）",
+      "name_en": "PolyU × BOCHK \"From Lion Rock to Space\" Aerospace Outreach Programme 2026/27",
+      "domain": "STEM / Space / Aerospace / Manufacturing",
+      "event_dates": "啟動禮暨科普公開講座 2027-01-16（星期六）13:30–16:30，香港理工大學 CDEF201（啟動禮報名截止 2027-01-13）；作品提交期 2027年2月至 2027-04-06（星期二）；入圍隊伍公布 2027-04-20；比賽日 2027-05-08（星期六）；結果公布及頒獎典禮 2027-05-15（星期六）",
+      "deadline": "2027-03-26",
+      "organizer": "教育局（EDB）與香港理工大學（PolyU）合辦；中銀香港（BOCHK）冠名贊助；中國宇航學會、香港宇航學會及 InnoHK 太空製造科技中心支持",
+      "eligibility": "香港及中國內地中學生；每隊 2–5 人；每所參賽學校須指定一名指導老師為主要聯絡人；歡迎不同學科背景的中學生，鼓勵跨校、跨級及跨學科合作",
+      "summary": "教育局與理大合辦的中學生航天外展計劃，本年度旗艦活動為「太空及月球表面製造比賽」（In-Space and Lunar Surface Manufacturing Competition）。隊伍須就太空或月球表面製造的挑戰提出創新而清晰的方案，並以適合中學生程度的概念驗證示範展示意念。提交內容包括隊伍資料、最多 15 頁的 PPTX 簡報，以及最少一位中學生隊員講解項目的 YouTube 影片連結（最多 3 分鐘）。計劃亦包括啟動禮暨公開講座（吳波教授、溫燮文教授主講）及理大深空探測研究中心實驗室與大學展覽館導賞。",
+      "official_link": "https://www.polyu.edu.hk/para/news-and-events/from-lion-rock-to-space/",
+      "scores": {
+        "organizer_scale": 5,
+        "awards": 4,
+        "recognition": 4,
+        "complexity": 3
+      },
+      "notes": "教育局科學教育組 2026-12-22 邀請信；日期、資格及獎項據理大官方頁核對。比賽報名（初步登記）截止 2027-03-26（星期五），報名表 https://polyu.qualtrics.com/jfe/form/SV_2hI2sNOXYx85N0W?Q_CHL=qr 。啟動禮報名截止 2027-01-13（星期三），報名 https://forms.cloud.microsoft/r/Q0fJ1NWMBF 。獎項（每隊）：冠軍 HK$20,000（1隊）；亞軍 HK$10,000（1隊）；季軍 HK$6,000（1隊）；優異獎（第4至15名）HK$2,000（12隊）；特別獎 HK$5,000（2隊）。中文名稱「由獅子山到太空」為譯名，官方頁以英文名稱為準。分數：規模5（教育局與理大合辦）／獎項4（冠軍獎金 HK$20,000 及多個現金獎）／認受4／複雜3（小組項目、簡報及短片）。",
+      "total_recommend": 13,
+      "upcoming": true
+    },
+    {
+      "id": "cuhk-life-sciences-outreach-talks",
+      "name": "中大生命科學學院中學科普及入學講座（Popular Science & Admission Talks）",
+      "name_en": "CUHK School of Life Sciences Popular Science & Admission Talks for Secondary Schools",
+      "domain": "Science / Biology / University Outreach",
+      "event_dates": "由學校與學院商定到校日期；郵件未列固定舉行日期",
+      "deadline": null,
+      "organizer": "香港中文大學生命科學學院（School of Life Sciences, The Chinese University of Hong Kong）",
+      "eligibility": "中學生，尤其中四及中五；由理科老師或升學輔導老師透過網上表格提出申請，講座可在學校進行",
+      "summary": "中大生命科學學院為中學提供到校外展講座，可組合入學講座（約25分鐘）、本科生分享（約10分鐘）及教授主講的科普講座（約45分鐘）。科普題目包括腸道健康、香港地球生物基因組計劃、紅樹林生態、動物飛行演化、結構生物學與藥物、人工智能與食品生產、果蠅學習與記憶、蚯蚓與土壤、食品與營養學升學及就業、香港海洋生物多樣性，以及2047年糧食供應等。",
+      "official_link": "https://cloud.itsc.cuhk.edu.hk/webform/view.php?id=13747382",
+      "scores": {
+        "organizer_scale": 3,
+        "awards": 1,
+        "recognition": 3,
+        "complexity": 1
+      },
+      "notes": "學校資訊 2026-12-22 轉寄中大生命科學學院邀請。屬學校申請的到校講座，郵件未列申請截止日或固定活動日期，故 deadline 留空，不臆造。連結為郵件提供的網上申請表。查詢 [電郵略去]／3943 6122。分數：規模3（大學學系／學院）／獎項1（講座，未列獎項）／認受3／複雜1。",
+      "total_recommend": 7,
+      "upcoming": true
+    },
+    {
+      "id": "eduhk-psych-relationships-talk-2027",
+      "name": "香港教育大學心理學系公開講座：《心繫彼此：讀懂生活中的人際關係》",
+      "name_en": "EdUHK Department of Psychology Public Lecture: Connecting Hearts — Understanding Interpersonal Relationships in Everyday Life",
+      "domain": "Psychology / Public Lecture",
+      "event_dates": "2027-01-23（星期六）14:00–15:30，香港中央圖書館一號活動室（銅鑼灣高士威道66號）；廣東話",
+      "deadline": null,
+      "organizer": "香港教育大學心理學系（Department of Psychology, The Education University of Hong Kong）",
+      "eligibility": "公開講座，誠邀機構、學校及各界人士參加；須網上報名，成功報名後會收到確認電郵",
+      "summary": "潘啟德博士（教大心理學系副系主任（研究）及副教授）主講，探討歸屬需要、社會排斥與被物化的經歷如何影響情緒、想法和行為，以及哪些心理資源和策略有助應對，並分辨哪些關係能給予支持、哪些會消耗心力。",
+      "official_link": "https://eduhk.au1.qualtrics.com/jfe/form/SV_cNjLAKp6PPAo9Uy",
+      "scores": {
+        "organizer_scale": 3,
+        "awards": 1,
+        "recognition": 2,
+        "complexity": 1
+      },
+      "notes": "學校資訊 2026-12-22 轉寄。郵件及海報均未列出報名截止日，故 deadline 留空，不臆造。連結為郵件提供的報名表。查詢 (852) 2948 8704／[電郵略去]。分數：規模3（大學學系）／獎項1（公開講座，未列獎項）／認受2／複雜1。",
+      "total_recommend": 6,
       "upcoming": true
     }
   ]
