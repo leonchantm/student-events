@@ -1,8 +1,8 @@
 {
   "meta": {
-    "as_of": "2026-12-24",
-    "scan_notes": "Daily scan 2026-12-24 HKT. Reviewed mail after last scan 2026-12-23 11:57 HKT. Added mingpao-campus-sustainability-award-2027 and ice-challenge-2026-27. Updated hklf-exploring-new-horizons-2027 visit schedule to the official 20-session list, including Centre for Novostics on 2027-01-15. Catalogue 163.",
-    "event_count": 163
+    "as_of": "2026-12-29",
+    "scan_notes": "Daily scan 2026-12-29 HKT. Reviewed mail after last scan 2026-12-28 11:57 HKT. Added enjoyneer-yingchuang-weilai-ai-story-2027 and stem-racing-hk-development-class-2027. Catalogue 165.",
+    "event_count": 165
   },
   "events": [
     {
@@ -3426,6 +3426,48 @@
         "complexity": 3
       },
       "total_recommend": 10,
+      "upcoming": true
+    },
+    {
+      "id": "enjoyneer-yingchuang-weilai-ai-story-2027",
+      "name": "第二屆「影創未來：生成式人工智能故事力大賽（2027）」",
+      "name_en": "2nd Yingchuang Weilai: Generative AI Storytelling Competition (2027)",
+      "domain": "AI / Media / Civic Education",
+      "event_dates": "頒獎典禮：2027-06-04，香港會議展覽中心（HKCEC）「AI+ Power」場館。",
+      "deadline": "2027-05-29",
+      "organizer": "工程思教育服務有限公司（Enjoyneer Education Limited）",
+      "eligibility": "設中學組及小學組，兩組分開評審。參賽費用全免。",
+      "summary": "邀請學生運用人工智能技術結合敘事能力，以影像說好個人、社區與國家的故事。創作圍繞「科技與未來」、「文化與歷史」、「社會與民生」及「奇幻與想像」四大方向。評審準則為創意敘事（30%）、AI技術應用（25%）、美學表現（25%）及主題契合度（20%）。各組別設金獎、銀獎及銅獎。線上作品提交截止 2027-05-29；頒獎典禮 2027-06-04 於香港會議展覽中心舉行。",
+      "official_link": "https://docs.google.com/forms/d/e/1FAIpQLSc804Xvj7Uwi5BgBfYtpLbTlx6W2bBs62swGeOzbHzrJ6SaNA/viewform",
+      "scores": {
+        "organizer_scale": 2,
+        "awards": 3,
+        "recognition": 1,
+        "complexity": 3
+      },
+      "notes": "學校傳真 2026-12-28 17:02 HKT（傳真本身時間 2026-12-28 10:30）。報名方式為掃描傳真上的二維碼；解碼結果為報名表 https://docs.google.com/forms/d/e/1FAIpQLSc804Xvj7Uwi5BgBfYtpLbTlx6W2bBs62swGeOzbHzrJ6SaNA/viewform ，表格標題為第二屆「影創未來：生成式人工智能故事力大賽 (2027)」報名表格，所列截止日期、頒獎日期、組別、費用及獎項與傳真一致。deadline 為線上作品提交截止 2027-05-29。分數：規模2（教育服務公司主辦）／獎項3（各組金、銀、銅獎及會展頒獎典禮）／認受1（第二屆，商業教育機構賽事）／複雜3（生成式人工智能影像敘事）。",
+      "total_recommend": 6,
+      "upcoming": true
+    },
+    {
+      "id": "stem-racing-hk-development-class-2027",
+      "name": "2027 STEM Racing HK Development Class",
+      "name_en": "2027 STEM Racing Hong Kong Development Class",
+      "domain": "STEM / Engineering / Design",
+      "event_dates": "Development Class 比賽：2027-06-26 或 2027-09-18，香港科學園 Data Technology Hub（官網 Upcoming Events）。Yondar STEM Center 週末訓練（附件所列星期六／日）：2027-01-16、01-17、01-30、01-31、02-13、02-14、02-27、02-28、03-06、03-07、03-13、03-14、03-20、03-21、04-10、04-11、04-17、04-18、05-08、05-09；時段 09:30–12:30 或 14:00–17:00，或與主辦商討。合資格隊伍可晉級 Professional Class；Professional Class 比賽 2027-12-11 至 12-12。冠軍隊或有機會代表香港參加 STEM Racing World Finals 2028。",
+      "deadline": null,
+      "organizer": "STEM Racing Hong Kong & Macau（Yondar）",
+      "eligibility": "中學生，年齡 11–19 歲。以隊伍報名；郵件寫每隊 4–6 人，課程簡介寫建議每隊 5–6 人。每隊須準備 2 部 Windows 手提電腦。",
+      "summary": "國際 STEM Racing 計劃的 2027 Development Class，學生以 4–6 人一隊，經 30 小時訓練設計、製作、測試並比賽微型方程式賽車，涵蓋工程設計、空氣動力、項目管理及簡報。訓練 30 小時（包括比賽／資格賽）。課程費每隊港幣 38,000 元；2026-12-31 或之前報名可享早鳥價每隊港幣 36,000 元。比賽報名費每隊港幣 6,000 元，兩部賽車連製作服務為每隊港幣 8,800 元。郵件及附件未列報名截止日期，故 deadline 留空；2026-12-31 只是早鳥優惠期限。",
+      "official_link": "https://www.stemracinghkmo.com/courses/development-professional-class",
+      "scores": {
+        "organizer_scale": 4,
+        "awards": 4,
+        "recognition": 3,
+        "complexity": 4
+      },
+      "notes": "學校資訊 2026-12-29 09:15 HKT 轉寄 STEM Racing HKMO 郵件（原信 2026-12-29 00:01）。報名表：https://forms.gle/DbiRhMYqcAvES48P9 。官網課程頁 https://www.stemracinghkmo.com/courses/development-professional-class 於 2026-12-29 核實 2027 Development Class 日期、費用及晉級安排。比賽場地 HKSTP Data Technology Hub 見 https://www.stemracinghkmo.com/events/upcoming-events 。兩隊或以上可申請到校訓練；只報一隊建議到葵涌 Yondar STEM Center 週末訓練。分數：規模4（國際 STEM Racing 計劃的香港及澳門賽事）／獎項4（晉級 Professional Class，冠軍隊或可代表香港參加 2028 世界決賽）／認受3／複雜4（30 小時訓練、CAD／設計組合及硬件賽車）。",
+      "total_recommend": 11,
       "upcoming": true
     }
   ]
