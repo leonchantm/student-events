@@ -1,8 +1,8 @@
 {
   "meta": {
-    "as_of": "2026-12-29",
-    "scan_notes": "Daily scan 2026-12-29 HKT. Reviewed mail after last scan 2026-12-28 11:57 HKT. Added enjoyneer-yingchuang-weilai-ai-story-2027 and stem-racing-hk-development-class-2027. Catalogue 165.",
-    "event_count": 165
+    "as_of": "2026-12-30",
+    "scan_notes": "Daily scan 2026-12-30 HKT. Reviewed mail after last scan 2026-12-29 11:56 HKT. Added jc-marine-plastic-education-carnival-2027. Catalogue 166.",
+    "event_count": 166
   },
   "events": [
     {
@@ -3468,6 +3468,27 @@
       },
       "notes": "學校資訊 2026-12-29 09:15 HKT 轉寄 STEM Racing HKMO 郵件（原信 2026-12-29 00:01）。報名表：https://forms.gle/DbiRhMYqcAvES48P9 。官網課程頁 https://www.stemracinghkmo.com/courses/development-professional-class 於 2026-12-29 核實 2027 Development Class 日期、費用及晉級安排。比賽場地 HKSTP Data Technology Hub 見 https://www.stemracinghkmo.com/events/upcoming-events 。兩隊或以上可申請到校訓練；只報一隊建議到葵涌 Yondar STEM Center 週末訓練。分數：規模4（國際 STEM Racing 計劃的香港及澳門賽事）／獎項4（晉級 Professional Class，冠軍隊或可代表香港參加 2028 世界決賽）／認受3／複雜4（30 小時訓練、CAD／設計組合及硬件賽車）。",
       "total_recommend": 11,
+      "upcoming": true
+    },
+    {
+      "id": "jc-marine-plastic-education-carnival-2027",
+      "name": "賽馬會「拾塑行動」教育計劃：免費海洋塑膠教育活動及閉幕禮暨「大塑除」嘉年華",
+      "name_en": "Jockey Club Marine Plastic Challenge Education Programme: Free School Education Programme and Closing Ceremony cum Ocean Park Cleanup Carnival",
+      "domain": "Environmental Education / Marine Conservation / Sustainability",
+      "event_dates": "免費海洋塑膠教育活動：報名表列可預約日期為 2026-09-01 至 2027-03-31（逢星期二、三、四，公眾假期及計劃指定不適用日子除外）；每節 1 小時 15 分鐘，時段為上午 10:15–11:30 或下午 1:45–3:00；集合及活動地點為海洋公園水上樂園。閉幕禮暨海洋公園「大塑除」嘉年華：海報列 2027-01-30（星期六）11:00–18:00，灣仔 HarbourChill 海濱休閒站；內容包括閉幕禮、淨灘行動、互動遊戲攤位及升級改造工作坊，費用全免。",
+      "deadline": null,
+      "organizer": "香港海洋公園（香港賽馬會慈善信託基金捐助；協辦機構 Clean Waterways Initiative）",
+      "eligibility": "免費教育活動對象為中小學生，須以學校名義報名，並由學校職員擔任聯絡人及隨隊帶領。每節最少 15 位學生，上限 50 人（包括負責老師及學生）。只適用於教育局學校級別中的小學、中學及國際學校（包括特殊學校），不適用於歸類為「其他」的學校。參加者須為申請學校的註冊學生。費用全免。嘉年華歡迎學校師生及家長參與，費用全免。",
+      "summary": "香港海洋公園主辦、香港賽馬會慈善信託基金捐助的賽馬會「拾塑行動」教育計劃，以提高公眾及學生對海洋塑膠污染的認知。免費教育活動以分組遊戲認識海洋塑膠污染的源頭及影響，並由船長實地介紹太陽能淨港船收集海洋垃圾的運作。計劃進入最後階段，因有單位取消而重新開放少量教育活動名額，先到先得。計劃亦將於農曆新年前舉行最後一場「大塑除」嘉年華，同日舉行閉幕禮。",
+      "official_link": "https://form.jotform.com/260531716760455",
+      "scores": {
+        "organizer_scale": 4,
+        "awards": 2,
+        "recognition": 3,
+        "complexity": 1
+      },
+      "notes": "學校資訊 2026-12-30 08:19 HKT 轉寄海洋公園 marineplastic 郵件（原信 2026-12-29 15:44）。同一計劃曾於 2026-09-07 邀請免費教育活動，當時未收入目錄；今次郵件重新開放最後名額，並附嘉年華海報。報名表 https://form.jotform.com/260531716760455 列明須於活動日期前最少 30 天提交，並無單一截止日期，故 deadline 留空，不臆造。嘉年華郵件寫更多詳情即將公布，未列報名截止日期。海報日期取自附件海報：2027-01-30 星期六 11:00–18:00，灣仔 HarbourChill 海濱休閒站。分數：規模4（海洋公園主辦、香港賽馬會慈善信託基金捐助）／獎項2（嘉年華提及限定紀念品及新春小禮物，非比賽獎項）／認受3／複雜1（學校團體教育活動及公開嘉年華）。",
+      "total_recommend": 9,
       "upcoming": true
     }
   ]
