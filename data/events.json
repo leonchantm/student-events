@@ -1,8 +1,8 @@
 {
   "meta": {
-    "as_of": "2026-12-30",
-    "scan_notes": "Daily scan 2026-12-30 HKT. Reviewed mail after last scan 2026-12-29 11:56 HKT. Added jc-marine-plastic-education-carnival-2027. Catalogue 166.",
-    "event_count": 166
+    "as_of": "2026-12-31",
+    "scan_notes": "Daily scan 2026-12-31 HKT. Reviewed mail after last scan 2026-12-30 11:58 HKT. Added smarthon-cup-ai-innovation-challenge-2027, ice-hka-shaping-our-future-city-2027, hkust-science-laboratory-workshops-2027. Catalogue 169.",
+    "event_count": 169
   },
   "events": [
     {
@@ -3489,6 +3489,69 @@
       },
       "notes": "學校資訊 2026-12-30 08:19 HKT 轉寄海洋公園 marineplastic 郵件（原信 2026-12-29 15:44）。同一計劃曾於 2026-09-07 邀請免費教育活動，當時未收入目錄；今次郵件重新開放最後名額，並附嘉年華海報。報名表 https://form.jotform.com/260531716760455 列明須於活動日期前最少 30 天提交，並無單一截止日期，故 deadline 留空，不臆造。嘉年華郵件寫更多詳情即將公布，未列報名截止日期。海報日期取自附件海報：2027-01-30 星期六 11:00–18:00，灣仔 HarbourChill 海濱休閒站。分數：規模4（海洋公園主辦、香港賽馬會慈善信託基金捐助）／獎項2（嘉年華提及限定紀念品及新春小禮物，非比賽獎項）／認受3／複雜1（學校團體教育活動及公開嘉年華）。",
       "total_recommend": 9,
+      "upcoming": true
+    },
+    {
+      "id": "smarthon-cup-ai-innovation-challenge-2027",
+      "name": "SMARTHON CUP AI 國際創新挑戰賽 2027",
+      "name_en": "SMARTHON CUP International AI Innovation Challenge 2027",
+      "domain": "STEM / AI / IoT / Smart City",
+      "event_dates": "香港隊伍簡介會及工作坊：2027-01-15、2027-01-22、2027-01-29（星期五）16:30–18:30，對象為香港中小學教師，任選一場。香港隊伍報名截止 2027-02-01；培訓工作坊 2027年2月；初賽交件截止 2027-04-03；晉級名單 2027-04-17；總決賽簡報提交 2027-06-26；香港現場國際總決賽暨頒獎典禮 2027-07-10，地點待公佈。海外隊伍時程不同：報名截止 2027-02-15，初賽交件截止 2027-04-10。",
+      "deadline": "2027-02-01",
+      "organizer": "研科 Smarthon Limited（主辦）；香港電腦教育學會（HKACE）支持",
+      "eligibility": "香港學校學生隊伍。初級組 7–12 歲，高級組 13–18 歲。每隊 1 名導師及 2–4 名學生。香港隊伍報名免費。作品須由學生親自製作並為原創。",
+      "summary": "參賽隊伍運用 micro:bit、人工智能及物聯網，圍繞智慧城市、智能家居及智慧耕種三個賽道之一設計方案。香港隊伍線上提交專案摘要、HEX 原始檔、架構圖及 3 分鐘示範影片，評審選出前 10 隊晉級總決賽，與海外、中國及新加坡隊伍角逐冠、亞、季軍及特別獎項。",
+      "official_link": "https://smarthon.cc/zh-hant/smarthon-cup-international-ai-innovation-challenge-2027/",
+      "scores": {
+        "organizer_scale": 3,
+        "awards": 3,
+        "recognition": 2,
+        "complexity": 4
+      },
+      "notes": "學校資訊 2026-12-30 14:55 HKT 轉寄 HKACE 郵件（原信 2026-12-30 11:02）。截止日期及賽程取自官方比賽頁：香港隊伍報名截止 2027年2月01日，海外隊伍報名截止 2027年2月15日。頁面另有「全球賽事時程規劃」列出 2027年5月15日等日期，與雙軌時程的總決賽 2027-07-10 並列，本紀錄以標明香港隊伍的雙軌時程為準。獎項：冠、亞、季軍及 9 項特別獎，總決賽暨頒獎典禮。分數：規模3（教育科技公司主辦的國際賽，HKACE 支持）／獎項3（公開頒獎及多項獎項）／認受2／複雜4（micro:bit、IoT 硬件、初賽提交及現場決賽）。",
+      "total_recommend": 8,
+      "upcoming": true
+    },
+    {
+      "id": "ice-hka-shaping-our-future-city-2027",
+      "name": "ICE HKA G&S「構建明日香港 2027」Shaping Our Future City 2027",
+      "name_en": "ICE HKA G&S Shaping Our Future City 2027",
+      "domain": "STEM / Civil Engineering / Sustainability",
+      "event_dates": "開幕禮暨城市定向 2027-02-20（星期六）09:15–17:30；工程工作坊 2027-03-06（星期六）09:00–17:00；工程參觀 2027-04-10（星期六）09:30–13:00；匯報比賽 2027-05-08（星期六）09:00–17:45。資料冊註明日期及時間或會更改。活動以英語及廣東話進行。成功獲選隊伍的確認電郵會於 2027-02-01 前發出。",
+      "deadline": "2027-01-18",
+      "organizer": "英國土木工程師學會香港分會畢業生及學生部（Institution of Civil Engineers Hong Kong Association Graduates and Students Division, ICE HKA G&S）",
+      "eligibility": "學校提名一支由 4 至 5 名中四至中五（或 Grade 10 至 Grade 11）學生組成的隊伍，須為同一學校學生。參加者須出席全部指定活動。",
+      "summary": "年度旗艦活動，以情境比賽推廣土木工程。今年主題為「河道新想像 · 工程創未來」（Reimagine the river • Engineer the future）。學生在年輕工程師指導下，為活化屯門河中游明渠提出方案，營造具活力的綠色河畔環境，並提升應對極端天氣的防洪能力。活動包括專家講座、工作坊、實地參觀、模擬持份者論壇及匯報比賽。今年亦列入教育局商校合作計劃（BSPP）。",
+      "official_link": "https://careerguidance.edb.hkedcity.net/en/activity/activities/activity-detail/icehk2027sofcca",
+      "scores": {
+        "organizer_scale": 3,
+        "awards": 1,
+        "recognition": 3,
+        "complexity": 3
+      },
+      "notes": "學校資訊 2026-12-30 15:43 HKT 轉寄 ICE 郵件（原信 2026-12-30 15:17）。學校報名表須於 2027-01-18 或之前以電郵提交。活動日期取自邀請信、報名表及資料冊。邀請信及資料冊沒有列明獎項內容，故獎項按不明計 1 分。官方連結為郵件所指的教育局商校合作計劃活動頁。分數：規模3（專業學會）／獎項1（未列明）／認受3（自 2018 年起舉辦，並列入教育局 BSPP）／複雜3（多次出席的小組專題及匯報）。",
+      "total_recommend": 7,
+      "upcoming": true
+    },
+    {
+      "id": "hkust-science-laboratory-workshops-2027",
+      "name": "香港科技大學理學院科學實驗室工作坊 2027（Science Laboratory Workshops 2027）",
+      "name_en": "HKUST School of Science: Science Laboratory Workshops (2027)",
+      "domain": "STEM / Science / Laboratory",
+      "event_dates": "2027-04-24（星期六）10:00–13:00：化學、數學、海洋科學、物理工作坊（A）；同日 14:30–17:00：上述四科工作坊（B），上下午內容相同，參加者選一節。人類遺傳學工作坊 2027-05-08 及 2027-05-09（星期六及日）10:00–16:00，須兩天都出席。地點為香港科技大學校園，面授。確認電郵預計 2027-03-12（星期五）前發給獲選者。",
+      "deadline": "2027-02-04",
+      "organizer": "香港科技大學理學院（School of Science, The Hong Kong University of Science and Technology）",
+      "eligibility": "化學、數學、海洋科學及物理工作坊適合修讀相關科目的中四至中五學生，以廣東話進行。數學及物理工作坊名額 30；海洋科學及化學工作坊名額 40。人類遺傳學工作坊對象為修讀生物的中五學生，以英語進行，名額 24。須在網上申請表撰寫約 100 字英文個人陳述；名額有限，以甄選方式取錄。",
+      "summary": "由本科生在理學院教員督導下帶領的面授實驗室工作坊，透過互動學習及示範鞏固科學概念，並分享在科大的學習經驗。完成任何一個工作坊、並把理學院一個或以上理學課程列為 JUPAS Band A 選擇的學生，可獲 OEA 額外分數：中五學生適用於 2028 年入學，中四學生適用於 2029 年入學。",
+      "official_link": "https://ust.az1.qualtrics.com/jfe/form/SV_bpHrcKhSmN8TNEq",
+      "scores": {
+        "organizer_scale": 4,
+        "awards": 1,
+        "recognition": 3,
+        "complexity": 2
+      },
+      "notes": "學校資訊 2026-12-30 15:44 HKT 轉寄科大理學院郵件（原信 2026-12-30 15:43）。報名截止 2027-02-04（星期四）。官方連結為郵件內的網上申請表。OEA 額外分數屬參與認可，不是比賽獎項，故獎項計 1。分數：規模4（大學校級單位理學院）／獎項1／認受3／複雜2（須提交個人陳述並經甄選）。",
+      "total_recommend": 8,
       "upcoming": true
     }
   ]
